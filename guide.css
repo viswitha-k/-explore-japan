@@ -1,0 +1,64 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f6efe6;
+color:#4a2a2a;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 50px;
+background:#7b1e1e;
+color:white;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.guide-container{
+max-width:900px;
+margin:50px auto;
+display:grid;
+grid-template-columns:1fr;
+gap:25px;
+}
+
+.guide-card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.guide-card:hover{
+transform:translateY(-5px);
+}
+
+.guide-card h3{
+color:#7b1e1e;
+margin-bottom:10px;
+}
+
+.guide-card ul{
+padding-left:20px;
+line-height:1.8;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#5a1414;
+color:white;
+margin-top:40px;
+}

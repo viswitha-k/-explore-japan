@@ -1,0 +1,74 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f6efe6;
+}
+
+
+/* HERO */
+
+.hero{
+height:50vh;
+background-image:url("plan.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.hero-text{
+background:rgba(0,0,0,0.5);
+color:white;
+padding:30px 50px;
+border-radius:10px;
+text-align:center;
+}
+
+
+/* FORM */
+
+.form-section{
+width:50%;
+margin:60px auto;
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:8px 8px 20px rgba(0,0,0,0.2);
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input, select, textarea{
+padding:10px;
+border-radius:5px;
+border:1px solid #ccc;
+font-size:16px;
+}
+
+button{
+background:#7b1e1e;
+color:white;
+border:none;
+padding:12px;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#5a1414;
+}
+
+#formMessage{
+margin-top:10px;
+font-weight:bold;
+}

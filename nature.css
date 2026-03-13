@@ -1,0 +1,115 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f6efe6;
+color:#333;
+}
+
+
+/* HERO */
+
+.hero{
+height:60vh;
+background-image:url("naturebg.avif");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.hero-text{
+background:rgba(0,0,0,0.45);
+color:white;
+padding:40px 60px;
+border-radius:10px;
+text-align:center;
+}
+
+.hero-text h1{
+font-size:55px;
+}
+
+.hero-text p{
+font-size:22px;
+margin-top:10px;
+}
+
+
+/* NATURE SECTION */
+
+.nature-section{
+width:85%;
+margin:auto;
+padding:60px 0;
+}
+
+.nature-row{
+display:flex;
+align-items:center;
+gap:40px;
+margin-bottom:60px;
+}
+
+.reverse{
+flex-direction:row-reverse;
+}
+
+.nature-image{
+flex:1;
+}
+
+.nature-image img{
+width:100%;
+border-radius:12px;
+box-shadow:6px 6px 18px rgba(0,0,0,0.3);
+}
+
+.nature-text{
+flex:1;
+}
+
+.nature-text h2{
+font-size:32px;
+margin-bottom:15px;
+color:#7b1e1e;
+}
+
+.nature-text p{
+font-size:18px;
+line-height:1.6;
+}
+
+
+/* FOOTER */
+
+.footer{
+background:#7b1e1e;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.nature-row{
+flex-direction:column;
+}
+
+.reverse{
+flex-direction:column;
+}
+
+.hero-text h1{
+font-size:38px;
+}
+
+}
